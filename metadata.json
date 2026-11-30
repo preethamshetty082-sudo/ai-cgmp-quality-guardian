@@ -1,0 +1,6 @@
+{
+  "name": "AI-cGMP Quality Guardian",
+  "description": "Predict the deviation. Prevent the failure. Protect the patient. Pharmaceutical manufacturing quality decision-support prototype with tablet-level PAT analytics and cGMP compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
